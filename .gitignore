@@ -1,0 +1,42 @@
+# 🧹 Ignore unnecessary and large files
+
+# Python cache and environment
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.env/
+.venv/
+*.ipynb_checkpoints
+
+# Mac system files
+.DS_Store
+
+# Model weights and checkpoints
+*.pth
+*.pt
+*.ckpt
+
+# Dataset and large image directories
+dataset/val2017/
+dataset/train2017/
+dataset/test2017/
+dataset/*.zip
+results_auto/images/
+results_auto/*.zip
+
+# Logs and temporary files
+logs/
+tmp/
+output/
+*.log
+
+# IDE and OS specific
+.vscode/
+.idea/
+Thumbs.db
+
+# Optional: if using Conda
+*.yaml
+*.yml

@@ -1,0 +1,20 @@
+person
+car
+chair
+broccoli
+bottle
+dining table
+potted plant
+cow
+book
+handbag
+boat
+cake
+tennis racket
+cup
+spoon
+knife
+bench
+horse
+bird
+remote
